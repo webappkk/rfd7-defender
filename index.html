@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>ปฏิทินเวรยาม</title>
+    <meta name="description" content="ระบบปฏิทินเวรยาม สำหรับสำนักจัดการทรัพยากรป่าไม้ที่ 7 (ขอนแก่น)">
+    <meta name="keywords" content="ระบบปฏิทินเวรยาม, ป่าไม้, ทรัพยากรป่าไม้">
+    <meta name="author" content="สำนักจัดการทรัพยากรป่าไม้ที่ 7">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ระบบปฏิทินเวรยาม">
+    <meta property="og:description" content="ระบบรายงานสำหรับสำนักจัดการทรัพยากรป่าไม้ที่ 7">
+
+<!-- 🛡️ Defender / เวรยาม Favicon -->
+<link rel="icon" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
+  <defs>
+    <linearGradient id='shield' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0%' stop-color='%231e3a8a'/>
+      <stop offset='100%' stop-color='%230f172a'/>
+    </linearGradient>
+
+    <linearGradient id='badge' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='%23facc15'/>
+      <stop offset='100%' stop-color='%23eab308'/>
+    </linearGradient>
+
+    <filter id='shadow'>
+      <feDropShadow dx='0' dy='3' stdDeviation='2'
+        flood-color='%23000000' flood-opacity='0.35'/>
+    </filter>
+  </defs>
+
+  <!-- Shield -->
+  <path d='M32 4
+           L52 12
+           V28
+           C52 44 42 54 32 60
+           C22 54 12 44 12 28
+           V12 Z'
+        fill='url(%23shield)'
+        filter='url(%23shadow)'/>
+
+  <!-- Gold Border -->
+  <path d='M32 8
+           L48 14
+           V28
+           C48 41 40 49 32 54
+           C24 49 16 41 16 28
+           V14 Z'
+        fill='none'
+        stroke='%23facc15'
+        stroke-width='2'/>
+
+  <!-- Star -->
+  <polygon
+    points='32,18 34.8,25 42,25 36,29.2 38.3,36 32,31.8 25.7,36 28,29.2 22,25 29.2,25'
+    fill='url(%23badge)'/>
+
+  <!-- Check Mark -->
+  <path d='M24 41 L30 47 L41 35'
+        fill='none'
+        stroke='%23ffffff'
+        stroke-width='3.5'
+        stroke-linecap='round'
+        stroke-linejoin='round'/>
+</svg>">
+
+<meta name="theme-color" content="#1e3a8a">
+
+    <style>
+        /* ✅ รีเซ็ตทุก margin/padding และกำหนด height เต็มจอ */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* ป้องกัน scrollbar ซ้อน */
+        }
+
+        /* ✅ iframe เต็มจอสมบูรณ์ */
+        #main-frame {
+            position: fixed;  /* fixed ดีกว่า absolute — ไม่ขยับตาม scroll */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+            background: #f3f4f6; /* สีพื้นหลังระหว่างรอโหลด */
+        }
+    </style>
+</head>
+<body>
+    <!-- 💡 เพิ่ม allow และ sandbox เพื่อปลดล็อกสิทธิ์ให้ Google Apps Script ทำงานในกรอบได้อย่างสมบูรณ์ -->
+    <iframe
+        id="main-frame"
+        allowfullscreen
+        allow="clipboard-read; clipboard-write"
+        sandbox="allow-top-navigation allow-top-navigation-by-user-activation allow-scripts allow-same-origin allow-forms allow-popups"
+        loading="eager"
+        title="ระบบปฏิทินเวรยาม"
+    ></iframe>
+
+    <script>
+        // 💡 ดึงพารามิเตอร์จาก URL ของ GitHub (ถ้ามี) ไปต่อท้าย Google Apps Script
+        // ช่วยให้ถ้ามีคนเข้าโดเมน Github พร้อม ?id=xxx ระบบจะส่งต่อไปได้ถูกต้อง
+        const urlParams = window.location.search;
+        const gasUrl = "https://script.google.com/macros/s/AKfycbw8h_GtNOfqyVPdS4dLlpJR0kHKOYDntVZM-1OTrXHlQORViYpM3KMpDlEdTZ7H0HkT/exec" + urlParams;
+        
+        document.getElementById("main-frame").src = gasUrl;
+    </script>
+</body>
+</html>
